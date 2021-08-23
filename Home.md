@@ -1,1 +1,1 @@
-Welcome to the liveCoding wiki!
+Welcome to the Live Coding wiki!
